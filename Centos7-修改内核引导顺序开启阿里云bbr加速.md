@@ -12,7 +12,7 @@ yum --enablerepo=elrepo-kernel install kernel-ml
 # 查看内核列表
 awk -F\' '$1=="menuentry " {print i++ " : " $2}' /etc/grub2.cfg
 
-grub2-set-default "CentOS Linux (4.10.2-1.el7.elrepo.x86_64) 7 (Core)"
+grub2-set-default "CentOS Linux (4.10.2-1.el7.elrepo.x86_64) 7 (Core)"  
 设置默认内核为 最新，比如上面的4.10.2-1.el7.elrepo.x86_64 ，
 
 # 验证
