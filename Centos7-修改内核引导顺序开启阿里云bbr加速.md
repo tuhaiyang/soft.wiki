@@ -6,8 +6,8 @@
 cat /proc/version
 
 # 在 CentOS 7 上安装新内核
-rpm --import https://www.elrepo.org/RPM-GPG-KEY-elrepo.org
-rpm -Uvh http://www.elrepo.org/elrepo-release-7.0-2.el7.elrepo.noarch.rpm
+rpm --import https://www.elrepo.org/RPM-GPG-KEY-elrepo.org  
+rpm -Uvh http://www.elrepo.org/elrepo-release-7.0-2.el7.elrepo.noarch.rpm  
 yum --enablerepo=elrepo-kernel install kernel-ml
 # 查看内核列表
 awk -F\' '$1=="menuentry " {print i++ " : " $2}' /etc/grub2.cfg
