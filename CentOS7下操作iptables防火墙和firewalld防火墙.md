@@ -134,7 +134,7 @@ systemctl status iptables.service
 查看服务是否开机启动：systemctl is-enabled firewalld.service  
 查看已启动的服务列表：systemctl list-unit-files|grep enabled  
 查看启动失败的服务列表：systemctl–failed  
-【7】Centos7下firewalld防火墙的使用
+【7】Centos7下firewalld防火墙的使用  
 ① 配置firewalld一些命令
 
 查看版本： firewall-cmd --version
