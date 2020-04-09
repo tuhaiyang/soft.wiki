@@ -1,121 +1,121 @@
 【1】安装iptables
 步骤与命令如下：
 
-## 先检查是否安装了iptables
+### 先检查是否安装了iptables
 service iptables status
 
-# 安装iptables
+### 安装iptables
 yum install -y iptables
 
-# 升级iptables（安装的最新版本则不需要）
+### 升级iptables（安装的最新版本则不需要）
 yum update iptables 
 
-# 安装iptables-services
+### 安装iptables-services
 yum install iptables-services
 
-# 永久关闭防火墙:
+### 永久关闭防火墙:
 
 [root@localhost ~] chkconfig   iptables off 
 
-# 永久关闭后启用:
+### 永久关闭后启用:
 
 [root@localhost ~] chkconfig   iptables on
 
 【2】禁用/停止自带的firewalld服务
 步骤与命令如下：
 
-# 查看firewalld运行状态
+### 查看firewalld运行状态
 systemctl status firewalld
 
-# 启动firewalld服务
+### 启动firewalld服务
 systemctl start firewalld
 
-# 停止firewalld服务
+### 停止firewalld服务
 systemctl disable  firewalld
 
-# 禁用firewalld服务
+### 禁用firewalld服务
 systemctl stop  firewalld
 
 【3】设置现有规则
 步骤与命令参考如下：
 
-# 查看iptables现有规则
+### 查看iptables现有规则
 iptables -L -n
 
-# 先允许所有,不然有可能会杯具
+### 先允许所有,不然有可能会杯具
 iptables -P INPUT ACCEPT
 
-# 清空所有默认规则
+### 清空所有默认规则
 iptables -F
 
-# 清空所有自定义规则
+### 清空所有自定义规则
 iptables -X
 
-# 所有计数器归0
+### 所有计数器归0
 iptables -Z
 
-# 允许来自于lo接口的数据包(本地访问)
+### 允许来自于lo接口的数据包(本地访问)
 iptables -A INPUT -i lo -j ACCEPT
 
-# 开放22端口
+### 开放22端口
 iptables -A INPUT -p tcp --dport 22 -j ACCEPT
 
-# 开放21端口(FTP)
+### 开放21端口(FTP)
 iptables -A INPUT -p tcp --dport 21 -j ACCEPT
 
-# 开放80端口(HTTP)
+### 开放80端口(HTTP)
 iptables -A INPUT -p tcp --dport 80 -j ACCEPT
 
-# 开放443端口(HTTPS)
+### 开放443端口(HTTPS)
 iptables -A INPUT -p tcp --dport 443 -j ACCEPT
 
-# 允许ping
+### 允许ping
 iptables -A INPUT -p icmp --icmp-type 8 -j ACCEPT
 
-# 允许接受本机请求之后的返回数据 RELATED,是为FTP设置的
+### 允许接受本机请求之后的返回数据 RELATED,是为FTP设置的
 iptables -A INPUT -m state --state  RELATED,ESTABLISHED -j ACCEPT
 
-# 其他入站一律丢弃
+### 其他入站一律丢弃
 iptables -P INPUT DROP
 
-# 所有出站一律绿灯
+### 所有出站一律绿灯
 iptables -P OUTPUT ACCEPT
 
-# 所有转发一律丢弃
+### 所有转发一律丢弃
 iptables -P FORWARD DROP
 
 其他参考规则如下：
 
-# 如果要添加内网ip信任（接受其所有TCP请求）
+### 如果要添加内网ip信任（接受其所有TCP请求）
 iptables -A INPUT -p tcp -s 45.96.174.68 -j ACCEPT
 
-# 过滤所有非以上规则的请求
+### 过滤所有非以上规则的请求
 iptables -P INPUT DROP
 
-# 要封停一个IP，使用下面这条命令：
+### 要封停一个IP，使用下面这条命令：
 iptables -I INPUT -s ***.***.***.*** -j DROP
 
-# 要解封一个IP，使用下面这条命令:
+### 要解封一个IP，使用下面这条命令:
 iptables -D INPUT -s ***.***.***.*** -j DROP
 
 【4】保存规则设定
 将会在/etc/sysconfig/路径下生产iptables文件。
 
-# 保存上述规则
+### 保存上述规则
 service iptables save
 
 
 【5】开启iptables服务
 步骤与命令如下：
 
-# 注册iptables服务
-# 相当于以前的chkconfig iptables on
+### 注册iptables服务
+### 相当于以前的chkconfig iptables on
 systemctl enable iptables.service
 
-# 开启服务
+### 开启服务
 systemctl start iptables.service
 
-# 查看状态
+### 查看状态
 systemctl status iptables.service
 
 
