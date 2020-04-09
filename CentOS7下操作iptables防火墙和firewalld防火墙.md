@@ -1,7 +1,7 @@
 【1】安装iptables
 步骤与命令如下：
 
-# 先检查是否安装了iptables
+## 先检查是否安装了iptables
 service iptables status
 
 # 安装iptables
