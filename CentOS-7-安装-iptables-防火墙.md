@@ -52,19 +52,19 @@ iptables -D INPUT -s ***.***.***.*** -j DROP        # 要解封一个IP，使用
 ### 保存规则设定
 
 
-#保存上述规则
+#保存上述规则  
 service iptables save
  
 
 ### 开启iptables服务 
 
 
-#注册iptables服务
-#相当于以前的chkconfig iptables on
-systemctl enable iptables.service
-#开启服务
-systemctl start iptables.service
-#查看状态
+#注册iptables服务  
+#相当于以前的chkconfig iptables on  
+systemctl enable iptables.service  
+#开启服务  
+systemctl start iptables.service  
+#查看状态  
 systemctl status iptables.service
  
 解决vsftpd在iptables开启后，无法使用被动模式的问题
