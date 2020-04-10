@@ -28,7 +28,7 @@ reboot
 
 # 重启后，编辑 /etc/sysctl.conf，加入或修改下面两行
 
-net.core.default_qdisc = fq
+net.core.default_qdisc = fq  
 net.ipv4.tcp_congestion_control = bbr
 # 保存后运行 sysctl -p
 
