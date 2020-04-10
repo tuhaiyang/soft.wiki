@@ -13,7 +13,7 @@ yum install -y iptables-services    # 安装iptables-services (CentOS 7)
 systemctl stop firewalld.service        # 停止firewall  
 systemctl disable firewalld.service     # 禁止firewall开机启动  
 firewall-cmd --state                    # 查看默认防火墙状态（关闭后显示not running，开启后显示running）  
-# firewall-cmd --state   
+#firewall-cmd --state   
 not running  
 #禁用firewalld服务  
 systemctl mask firewalld
