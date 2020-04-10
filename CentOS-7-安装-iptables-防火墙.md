@@ -74,10 +74,10 @@ systemctl status iptables.service
 修改或者添加以下内容
 
 
-#添加以下内容，注意顺序不能调换
-IPTABLES_MODULES="ip_conntrack_ftp"
-IPTABLES_MODULES="ip_nat_ftp"
-2.重新设置iptables设置
+#添加以下内容，注意顺序不能调换  
+IPTABLES_MODULES="ip_conntrack_ftp"  
+IPTABLES_MODULES="ip_nat_ftp"  
+2.重新设置iptables设置  
 
 iptables -A INPUT -m state --state  RELATED，ESTABLISHED -j ACCEPT
  
