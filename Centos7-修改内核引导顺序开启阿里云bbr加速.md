@@ -1,5 +1,8 @@
 # CentOS7 开启BBR
-                                                                                                                                                                                           # 查看CentOS版本                                                                                                                                                                                                                                                                                                                                                                  cat /etc/redhat-release
+
+# 查看CentOS版本
+
+cat /etc/redhat-release
 
 # 查看内核版本
 
