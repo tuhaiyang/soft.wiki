@@ -32,7 +32,7 @@ net.core.default_qdisc = fq
 net.ipv4.tcp_congestion_control = bbr
 # 保存后运行 sysctl -p
 
-# 运行 lsmod | grep tcp_bbr 看 BBR 是否已经正常启动，若显示 tcp_bbr 表示已经启动 
+运行 lsmod | grep tcp_bbr 看 BBR 是否已经正常启动，若显示 tcp_bbr 表示已经启动 
 
 # 注：CentOS 7 使用 grub2 作为引导程序。
 
