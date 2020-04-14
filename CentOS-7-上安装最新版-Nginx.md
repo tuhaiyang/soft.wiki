@@ -14,7 +14,7 @@ Nginx 可以作为一个独立的 Web 服务，也可以用来给 Apache 或是�
 
 1、 EPEL 仓库中有 Nginx 的安装包。如果你还没有安装过 EPEL，可以通过运行下面的命令来完成安装：
 
-sudo yum install epel-release
+sudo yum install epel-release  
 上面代码的意思是以 sudo 权限运行安装 epel-release，如果你当前登录的用户不是 root，则会提示你输入密码来运行，输入密码时是看不到输入的内容的，所以不用担心，继续输入就行。然后回车继续运行，后面的命令中如果包含 sudo 则都表明是刚提到的意思，不再重复解释。
 
 2、 输入以下命令来安装 Nginx：
