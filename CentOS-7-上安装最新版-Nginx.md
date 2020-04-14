@@ -102,11 +102,11 @@ sudo systemctl disable nginx
 * Nginx 日志文件（access.log 和 error.log ）位于 /var/log/nginx/ 目录中。建议为每个独立的服务配置不同的访问权限和错误日志文件，这样查找错误时，会更加方便快捷。  
 * 你可以将要部署的代码文件，存储在任何你想的位置，但是一般推荐存放在下列位置中的其中一个：  
 
-   ** /home/<user_name>/<site_name>
-   ** /var/www/<site_name>
-   ** /var/www/html/<site_name>
-   ** /opt/<site_name>
-   ** /usr/share/nginx/html
+   * /home/<user_name>/<site_name>
+   * /var/www/<site_name>
+   * /var/www/html/<site_name>
+   * /opt/<site_name>
+   * /usr/share/nginx/html
 ### 总结
 首先恭喜你，你已经成功的在 CentOS 7 上安装了 Nginx 服务，你现在可以在你的服务器中通过 Nginx 部署你的服务代码啦，如果你打算在服务器中部署多个服务，你可能需要阅读这篇文章 How To Set Up Nginx Server Blocks on CentOS 7（待翻译）。
 
