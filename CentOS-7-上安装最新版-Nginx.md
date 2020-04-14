@@ -94,20 +94,20 @@ sudo systemctl enable nginx
 sudo systemctl disable nginx  
 ### Nginx 的配置文件和最佳实践
 * 通过以上方式安装的 Nginx，所有相关的配置文件都在 /etc/nginx/ 目录中。  
-Nginx 的主配置文件是 /etc/nginx/nginx.conf。  
-为了使 Nginx 配置更易于维护，建议为每个服务（域名）创建一个单独的配置文件。  
-每一个独立的 Nginx 服务配置文件都必须以 .conf 结尾，并存储在 /etc/nginx/conf.d 目录中。您可以根据需求，创建任意多个独立的配置文件。  
-独立的配置文件，建议遵循以下命名约定，比如你的域名是 kaifazhinan.com，那么你的配置文件的应该是这样的/etc/nginx/conf.d/kaifazhinan.com.conf，如果你在一个服务器中部署多个服务，当然你也可以在文件名中加上 Nginx 转发的端口号，比如 kaifazhinan.com.3000.conf，这样做看起来会更加友好。  
-如果你的配置中有很多重复的代码，那么建议你创建一个 /etc/nginx/snippets 文件夹，在这里面存放所有会被复用的代码块，然后在各个需要用到的 Nginx 的配置文件中引用进去，这样可以更方便管理和修改。  
-Nginx 日志文件（access.log 和 error.log ）位于 /var/log/nginx/ 目录中。建议为每个独立的服务配置不同的访问权限和错误日志文件，这样查找错误时，会更加方便快捷。  
-你可以将要部署的代码文件，存储在任何你想的位置，但是一般推荐存放在下列位置中的其中一个：  
+* Nginx 的主配置文件是 /etc/nginx/nginx.conf。  
+* 为了使 Nginx 配置更易于维护，建议为每个服务（域名）创建一个单独的配置文件。  
+* 每一个独立的 Nginx 服务配置文件都必须以 .conf 结尾，并存储在 /etc/nginx/conf.d 目录中。您可以根据需求，创建任意多个独立的配置文件。  
+* 独立的配置文件，建议遵循以下命名约定，比如你的域名是 kaifazhinan.com，那么你的配置文件的应该是这样的/etc/nginx/conf.d/kaifazhinan.com.conf，如果你在一个服务器中部署多个服务，当然你也可以在文件名中加上 Nginx 转发的端口号，比如 kaifazhinan.com.3000.conf，这样做看起来会更加友好。  
+* 如果你的配置中有很多重复的代码，那么建议你创建一个 /etc/nginx/snippets 文件夹，在这里面存放所有会被复用的代码块，然后在各个需要用到的 Nginx 的配置文件中引用进去，这样可以更方便管理和修改。  
+* Nginx 日志文件（access.log 和 error.log ）位于 /var/log/nginx/ 目录中。建议为每个独立的服务配置不同的访问权限和错误日志文件，这样查找错误时，会更加方便快捷。  
+* 你可以将要部署的代码文件，存储在任何你想的位置，但是一般推荐存放在下列位置中的其中一个：  
 
-/home/<user_name>/<site_name>
-/var/www/<site_name>
-/var/www/html/<site_name>
-/opt/<site_name>
-/usr/share/nginx/html
-总结
+   * /home/<user_name>/<site_name>
+   * /var/www/<site_name>
+   * /var/www/html/<site_name>
+   * /opt/<site_name>
+   * /usr/share/nginx/html
+### 总结
 首先恭喜你，你已经成功的在 CentOS 7 上安装了 Nginx 服务，你现在可以在你的服务器中通过 Nginx 部署你的服务代码啦，如果你打算在服务器中部署多个服务，你可能需要阅读这篇文章 How To Set Up Nginx Server Blocks on CentOS 7（待翻译）。
 
 哦，对了，安全证书（HTTPS）是当今所有网站的“必备”功能。所以你可以阅读这篇文章 Secure Nginx with Let's Encrypt on CentOS 7（待翻译） 来学习如何通过 Let’s Encrypt SSL 生成免费的安全证书。
