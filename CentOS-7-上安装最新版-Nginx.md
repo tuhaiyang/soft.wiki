@@ -47,12 +47,12 @@ sudo systemctl status nginx
 然后会输出类型下面的内容
 
 ● nginx.service - The nginx HTTP and reverse proxy server  
-    &nbsp;Loaded: loaded (/usr/lib/systemd/system/nginx.service; enabled; vendor preset: disabled)  
-    &nbsp;Active: active (running) since Mon 2018-03-12 16:12:48 UTC; 2s ago  
-    &nbsp;Process: 1677 ExecStart=/usr/sbin/nginx (code=exited, status=0/SUCCESS)  
-    &nbsp;Process: 1675 ExecStartPre=/usr/sbin/nginx -t (code=exited, status=0/SUCCESS)  
-    &nbsp;Process: 1673 ExecStartPre=/usr/bin/rm -f /run/nginx.pid (code=exited, status=0/SUCCESS)  
-  &nbsp;Main PID: 1680 (nginx)  
+    Loaded: loaded (/usr/lib/systemd/system/nginx.service; enabled; vendor preset: disabled)  
+    Active: active (running) since Mon 2018-03-12 16:12:48 UTC; 2s ago  
+    Process: 1677 ExecStart=/usr/sbin/nginx (code=exited, status=0/SUCCESS)  
+    Process: 1675 ExecStartPre=/usr/sbin/nginx -t (code=exited, status=0/SUCCESS)  
+    Process: 1673 ExecStartPre=/usr/bin/rm -f /run/nginx.pid (code=exited, status=0/SUCCESS)  
+  Main PID: 1680 (nginx)  
     CGroup: /system.slice/nginx.service  
               ├─1680 nginx: master process /usr/sbin/nginx  
               └─1681 nginx: worker process  
