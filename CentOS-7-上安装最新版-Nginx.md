@@ -19,7 +19,7 @@ sudo yum install epel-release
 
 2、 输入以下命令来安装 Nginx：
 
-sudo yum install nginx
+sudo yum install nginx  
 如果这是您第一次从 EPEL 仓库中安装软件，yum 可能会提示您导入 EPEL GPG key：  
 Retrieving key from file:///etc/pki/rpm-gpg/RPM-GPG-KEY-EPEL-7  
 Importing GPG key 0x352C64E5:  
