@@ -60,9 +60,9 @@ Main PID: 1680 (nginx)
 
 通过下面的命令来打开这两个端口：
 
-sudo firewall-cmd --permanent --zone=public --add-service=http
-sudo firewall-cmd --permanent --zone=public --add-service=https
-sudo firewall-cmd --reload
+sudo firewall-cmd --permanent --zone=public --add-service=http  
+sudo firewall-cmd --permanent --zone=public --add-service=https  
+sudo firewall-cmd --reload  
 国内的服务器厂商，安全组也可能会默认屏蔽这两个端口，比如 阿里云 和 腾讯云，如果在 第 5 步 时发现无法访问，可以自行百度一下如何放开这两个端口。
 
 5、 验证 Nginx 是否成功启动，可以在浏览器中打开 http://YOUR_IP，您将看到默认的 Nginx 欢迎页面，类似于下图所示：
