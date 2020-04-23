@@ -37,59 +37,59 @@ iOS：点此下载。
 
 Ubuntu/Debian：
 
-apt install -y wget zipwget https://cdn.ipip.net/17mon/besttrace4linux.zip
+apt install -y wget zipwget https://cdn.ipip.net/17mon/besttrace4linux.zip  
 CentOS：
 
-yum -y install wget zipwget https://cdn.ipip.net/17mon/besttrace4linux.zip
+yum -y install wget zipwget https://cdn.ipip.net/17mon/besttrace4linux.zip  
 然后解压：
 
-unzip besttrace*
+unzip besttrace*  
 授予权限：
 
-chmod +x besttrace
+chmod +x besttrace  
 然后就可以运行了，比如：
 
-./besttrace 119.6.6.6
+./besttrace 119.6.6.6  
 这里的IP是你的本地IP，本地IP如何查看？请前往 www.ipip.net，首页就会显示：
 ![](https://www.bandwagonhost.net/wp-content/uploads/2017/12/QQ%E6%88%AA%E5%9B%BE20171226192133.png)
 
 
 在VPS上运行后，会看到下面所示：
 
-root@ubuntu:~# ./besttrace 61.139.2.69
-traceroute to 61.139.2.69 (61.139.2.69), 30 hops max, 60 byte packets
-1   *
-     *
-     *
-2173.254.205.144.static.quadranet.com (173.254.205.144) 0.94 ms AS8100 美国 加利福尼亚州 洛杉矶 quadranet.com            173.254.205.144.static.quadranet.com (173.254.205.144) 0.37 ms AS8100 美国 加利福尼亚州 洛杉矶 quadranet.com      173.254.205.144.static.quadranet.com (173.254.205.144) 0.46 ms AS8100 美国 加利福尼亚州 洛杉矶 quadranet.com
-3 218.30.48.193 7.55 ms AS4134 美国 加利福尼亚州 洛杉矶 CHINATELECOM
-   218.30.48.193 4.72 ms AS4134 美国 加利福尼亚州 洛杉矶 CHINATELECOM
-   218.30.48.193 7.45 ms AS4134 美国 加利福尼亚州 洛杉矶 CHINATELECOM
-4 59.43.182.74 169.99 ms * 中国 广东 广州 电信
-   59.43.182.74 150.83 ms * 中国 广东 广州 电信
-   59.43.182.74 162.29 ms * 中国 广东 广州 电信
-5 59.43.244.130 148.85 ms * 中国 广东 广州 电信
-   59.43.244.130 154.44 ms * 中国 广东 广州 电信
-   59.43.244.130 156.63 ms * 中国 广东 广州 电信
-6  *
-    *
-    *
-7 202.97.94.145 164.33 ms AS4134 中国 广东 广州 电信
-   202.97.94.145 154.00 ms AS4134 中国 广东 广州 电信
-   202.97.94.145 159.37 ms AS4134 中国 广东 广州 电信
-8 202.97.36.226 185.99 ms AS4134 中国 四川 成都 电信
-   202.97.36.226 191.77 ms AS4134 中国 四川 成都 电信
+root@ubuntu:~# ./besttrace 61.139.2.69  
+traceroute to 61.139.2.69 (61.139.2.69), 30 hops max, 60 byte packets  
+1    *  
+     *  
+     *  
+2173.254.205.144.static.quadranet.com (173.254.205.144) 0.94 ms AS8100 美国 加利福尼亚州 洛杉矶 quadranet.com              173.254.205.144.static.quadranet.com (173.254.205.144) 0.37 ms AS8100 美国 加利福尼亚州 洛杉矶 quadranet.com        173.254.205.144.static.quadranet.com (173.254.205.144) 0.46 ms AS8100 美国 加利福尼亚州 洛杉矶 quadranet.com  
+3 218.30.48.193 7.55 ms AS4134 美国 加利福尼亚州 洛杉矶 CHINATELECOM  
+   218.30.48.193 4.72 ms AS4134 美国 加利福尼亚州 洛杉矶 CHINATELECOM  
+   218.30.48.193 7.45 ms AS4134 美国 加利福尼亚州 洛杉矶 CHINATELECOM  
+4  59.43.182.74 169.99 ms * 中国 广东 广州 电信  
+   59.43.182.74 150.83 ms * 中国 广东 广州 电信  
+   59.43.182.74 162.29 ms * 中国 广东 广州 电信  
+5  59.43.244.130 148.85 ms * 中国 广东 广州 电信  
+   59.43.244.130 154.44 ms * 中国 广东 广州 电信  
+   59.43.244.130 156.63 ms * 中国 广东 广州 电信  
+6   *  
+    *  
+    *  
+7  202.97.94.145 164.33 ms AS4134 中国 广东 广州 电信  
+   202.97.94.145 154.00 ms AS4134 中国 广东 广州 电信  
+   202.97.94.145 159.37 ms AS4134 中国 广东 广州 电信  
+8  202.97.36.226 185.99 ms AS4134 中国 四川 成都 电信  
+   202.97.36.226 191.77 ms AS4134 中国 四川 成都 电信  
    202.97.36.226 188.74 ms AS4134 中国 四川 成都 电信
 9 *
    *
    *
-10 61.139.113.58 189.48 ms AS4134 中国 四川 成都 电信
-     61.139.113.58 182.74 ms AS4134 中国 四川 成都 电信
-     61.139.113.58 207.75 ms AS4134 中国 四川 成都 电信
-11 ns.sc.cninfo.net (61.139.2.69) 187.58 ms AS4134 中国 四川 成都 电信
-     ns.sc.cninfo.net (61.139.2.69) 182.24 ms AS4134 中国 四川 成都 电信
-     ns.sc.cninfo.net (61.139.2.69) 188.78 ms AS4134 中国 四川 成都 电信
-有几跳，每跳是哪里，最后总的延迟，也是一目了然。可以看到回程也是走的59.43回国，CN2路线，很稳。
+10  61.139.113.58 189.48 ms AS4134 中国 四川 成都 电信  
+     61.139.113.58 182.74 ms AS4134 中国 四川 成都 电信  
+     61.139.113.58 207.75 ms AS4134 中国 四川 成都 电信  
+11   ns.sc.cninfo.net (61.139.2.69) 187.58 ms AS4134 中国 四川 成都 电信  
+     ns.sc.cninfo.net (61.139.2.69) 182.24 ms AS4134 中国 四川 成都 电信  
+     ns.sc.cninfo.net (61.139.2.69) 188.78 ms AS4134 中国 四川 成都 电信  
+有几跳，每跳是哪里，最后总的延迟，也是一目了然。可以看到回程也是走的59.43回国，CN2路线，很稳。  
 
-其他
-至此，大家应该都会使用BestTrace来查看去程和回程了。BestTrace目前来看，称作Best并不为过，确实是好用。
+其他  
+至此，大家应该都会使用BestTrace来查看去程和回程了。BestTrace目前来看，称作Best并不为过，确实是好用。  
