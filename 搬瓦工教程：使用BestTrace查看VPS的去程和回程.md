@@ -3,7 +3,7 @@
 
 什么是回程？与之相对，回程自然就是VPS到你本地的路由。
 
-一、本地查看去程
+## 一、本地查看去程
 首先我们需要下载一下Best Trace这个软件。
 
 Windows：点此下载。
@@ -30,17 +30,20 @@ iOS：点此下载。
 
 众所周知，59.43就是CN2的IP段，所以去程走的是CN2毫无疑问。
 
-二、搬瓦工VPS上查看回程
+## 二、搬瓦工VPS上查看回程
 下面讲一下如何查看回程。回程自然需要在VPS上查看。首先我们需要登陆一下搬瓦工的VPS。如何登陆？《搬瓦工VPS登陆SSH教程》。
 
 登陆后，下载Linux版本的BestTrace：
 
-Ubuntu/Debian：
+### Ubuntu/Debian：
 
-apt install -y wget zipwget https://cdn.ipip.net/17mon/besttrace4linux.zip  
-CentOS：
+apt install -y wget zip  
+wget https://cdn.ipip.net/17mon/besttrace4linux.zip  
 
-yum -y install wget zipwget https://cdn.ipip.net/17mon/besttrace4linux.zip  
+### CentOS：
+
+yum -y install wget zip  
+wget https://cdn.ipip.net/17mon/besttrace4linux.zip  
 然后解压：
 
 unzip besttrace*  
