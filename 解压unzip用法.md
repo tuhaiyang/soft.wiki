@@ -7,7 +7,7 @@ unzip test.zip
 
 ### 3、解压的时候，有时候不想覆盖已经存在的文件，那么可以加上-n参数
 
-unzip -n test.zip
+unzip -n test.zip  
 unzip -n -d /temp test.zip
 
 ### 4、只看一下zip压缩包中包含哪些文件，不进行解压缩
