@@ -45,11 +45,12 @@ wget https://cdn.ipip.net/17mon/besttrace4linux.zip
 yum -y install wget zip  
 wget https://cdn.ipip.net/17mon/besttrace4linux.zip  
 
-然后解压：
+然后解压：  
 unzip -d test besttrace*  
 
-授予权限：
+授予权限：  
 chmod +x besttrace  
+
 然后就可以运行了，比如：
 
 ./besttrace 119.6.6.6  
