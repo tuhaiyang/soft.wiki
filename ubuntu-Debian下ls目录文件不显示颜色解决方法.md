@@ -1,0 +1,1 @@
+### sudo echo 'alias ls="ls --color=auto" ' >> /etc/bash.bashrc
