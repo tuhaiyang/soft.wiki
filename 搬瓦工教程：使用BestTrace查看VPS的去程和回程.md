@@ -64,7 +64,10 @@ traceroute to 61.139.2.69 (61.139.2.69), 30 hops max, 60 byte packets
 1    *  
      *  
      *  
-2173.254.205.144.static.quadranet.com (173.254.205.144) 0.94 ms AS8100 美国 加利福尼亚州 洛杉矶 quadranet.com   173.254.205.144.static.quadranet.com (173.254.205.144) 0.37 ms AS8100 美国 加利福尼亚州 洛杉矶 quadranet.com  
+2173.254.205.144.static.quadranet.com (173.254.205.144) 0.94 ms AS8100 美国 加利福尼亚州 洛杉矶 quadranet.com 
+ 
+173.254.205.144.static.quadranet.com (173.254.205.144) 0.37 ms AS8100 美国 加利福尼亚州 洛杉矶 quadranet.com 
+ 
 173.254.205.144.static.quadranet.com (173.254.205.144) 0.46 ms AS8100 美国 加利福尼亚州 洛杉矶 quadranet.com  
 
 3 218.30.48.193 7.55 ms AS4134 美国 加利福尼亚州 洛杉矶 CHINATELECOM  
