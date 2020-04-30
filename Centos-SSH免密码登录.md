@@ -48,9 +48,11 @@ $ssh -i ~/.ssh/id_rsa root@192.168.1.108
 可能是文件权限问题，设置私钥文件权限为 600即可。  
 chmod 600 ~/.ssh/id_rsa  
 
-现在使用命令 ssh-keygen -t rsa  生成ssh，默认是以新的格式生成，id_rsa的第一行变成了“BEGIN OPENSSH PRIVATE KEY” 而不在 
- 是“BEGIN RSA PRIVATE KEY”，此时用来msyql、MongoDB，配置ssh登陆的话，可能会报 “Resource temporarily unavailable.  
- Authentication by key (/Users/youname/.ssh/id_rsa) failed (Error -16). (Error #35)” 提示资源不可用，这就是id_rsa 格式不对造成的  
+现在使用命令 ssh-keygen -t rsa  生成ssh，默认是以新的格式生成，  
+id_rsa的第一行变成了“BEGIN OPENSSH PRIVATE KEY” 而不在 是“BEGIN RSA PRIVATE KEY”，  
+此时用来msyql、MongoDB，配置ssh登陆的话，  
+可能会报 “Resource temporarily unavailable.  Authentication by key (/Users/youname/.ssh/id_rsa) failed (Error -16). (Error #35)”  
+提示资源不可用，这就是id_rsa 格式不对造成的  
 
 ### 解决方法（一）：
 
