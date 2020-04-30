@@ -91,10 +91,10 @@ tempkey的内容：
 b3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAA...
 -----END OPENSSH PRIVATE KEY-----
 ```
-转换为ppk格式：
+转换为ppk格式：  
 `puttygen tempkey -o tempkey.ppk`
 
-转换回openssh格式：
+转换回openssh格式：  
 `puttygen tempkey.ppk -O private-openssh -o tempkey.oldformat`
 
 tempkey.oldformat的内容：
