@@ -5,9 +5,9 @@
 
 结果显示为en-US.UTF-8
 
-现在我们可以通过一行命令来临时改变语言环境
-export LANG=zh_CN.UTF-8
+### 一、打开终端，  
+输入sudo gedit /etc/default/locale (或者直接打开该目录下对应的文件)。
 
-再通过SSH连接远程服务器后就可以显示中文了
-
-但是这样的设置是临时起作用的，如果想永久生效可以在环境变量里面设置
+### 二、将第一默认的字符编码改为utf-8：  
+LANG=zh_CN.UTF-8  
+LANGUAGE=”zh_CN:zh:en_US:en”   
