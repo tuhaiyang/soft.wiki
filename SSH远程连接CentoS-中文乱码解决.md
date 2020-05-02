@@ -21,8 +21,8 @@ LC_ALL=
 [root@bogon /]# vi /etc/locale.conf  
 然后把里边内容改为：  
 
-LANG="zh_CN.GB18030"  
-LANGUAGE="zh_CN.GB18030:zh_CN.GB2312:zh_CN"  
+LANG="zh_CN.UTF-8"  
+LANGUAGE="zh_CN.UTF-8"  
 SUPPORTED="zh_CN.UTF-8:zh_CN:zh:en_US.UTF-8:en_US:en"  
 SYSFONT="lat0-sun16"  
 
