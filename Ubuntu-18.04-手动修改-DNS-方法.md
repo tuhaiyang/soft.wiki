@@ -46,4 +46,6 @@ DNS=8.8.8.8 8.8.4.4
 修改完成后重启 system resolve 服务生效：  
 
 systemctl restart systemd-resolved.service  
+### 查询dns服务状态
+systemd-resolve --status  
 通过该方法修改的 DNS 在系统重启后不会被还原，永久有效。  
