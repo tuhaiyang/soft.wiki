@@ -4,6 +4,6 @@
 
 ## 2，在显示的cdromBoot runweasel后输入autoPartitionOSDataSize=8192  
 
-完整显示：cdromBoot runweasel autoPartitionOSDataSize=8192，  
-注意大小写，8192表示指定OSDataSzie为8GB，对比6.7系统，  
-给出8GB完全可以满足VMware tools、scratch以及coredump空间的需求。  
+## 完整显示：cdromBoot runweasel autoPartitionOSDataSize=8192，  
+## 注意大小写，8192表示指定OSDataSzie为8GB，对比6.7系统，  
+## 给出8GB完全可以满足VMware tools、scratch以及coredump空间的需求。  
