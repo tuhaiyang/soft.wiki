@@ -22,6 +22,7 @@ The key fingerprint is:
 如此便完成了公钥的安装。为了确保连接成功，请保证以下文件权限正确：  
 
 [root@host .ssh]chmod600authorizedkeys[root@host.ssh] chmod 700 ~/.ssh  
+
 3. ### 设置 SSH，打开密钥登录功能  
 
 编辑 /etc/ssh/sshd_config 文件，进行如下设置：  
