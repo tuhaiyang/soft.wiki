@@ -49,7 +49,7 @@
 
 ## 五、常用命令
 
-`v2ray [-h|--help] [options]  
+v2ray [-h|--help] [options]  
      -h, --help           查看帮助  
      -v, --version        查看版本号  
      start                启动 V2Ray  
@@ -71,7 +71,7 @@
      stats                v2ray流量统计  
      iptables             iptables流量统计  
      clean                清理日志  
-     log                  查看日志`  
+     log                  查看日志   
 
 ## 六、VPS增加SWAP（不需要）  
 `wget https://www.moerats.com/usr/shell/swap.sh && bash swap.sh`
