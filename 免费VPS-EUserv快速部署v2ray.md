@@ -71,7 +71,7 @@ v2ray [-h|--help] [options]
      stats                  v2ray流量统计  
      iptables               iptables流量统计  
      clean                  清理日志  
-     log                    查看日志   
+     log               &&     查看日志   
 
 ## 六、VPS增加SWAP（不需要）  
 `wget https://www.moerats.com/usr/shell/swap.sh && bash swap.sh`
