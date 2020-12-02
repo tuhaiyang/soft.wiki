@@ -3,7 +3,7 @@
 
 2. Cloudflare账号  
 
-3.域名已经由Cloudflare接管，并添加AAAA记录打开小云朵解析成功，SSL/TLS中选择完全模式  
+3. 域名已经由Cloudflare接管，并添加AAAA记录打开小云朵解析成功，SSL/TLS中选择完全模式  
 
 ## 二、修改EUserv的域名  
 
