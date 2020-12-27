@@ -3,7 +3,7 @@ CentOS下，有一个很智能的功能，就是只输入一条历史命令的�
 
   打开 /etc/inputrc 文件，搜索关键字 history-search，如图，删除这两行前面的#，退出保存，再重新登录terminal即可。  
 
-# alternate mappings for "page up" and "page down" to search the history  
+#alternate mappings for "page up" and "page down" to search the history  
 "\e[5~": history-search-backward  
 "\e[6~": history-search-forward  
 
