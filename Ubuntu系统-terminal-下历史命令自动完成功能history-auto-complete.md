@@ -3,9 +3,9 @@ CentOS下，有一个很智能的功能，就是只输入一条历史命令的�
 
   打开 /etc/inputrc 文件，搜索关键字 history-search，如图，删除这两行前面的#，退出保存，再重新登录terminal即可。  
 
-`# alternate mappings for "page up" and "page down" to search the history
-"\e[5~": history-search-backward
-"\e[6~": history-search-forward`
+# alternate mappings for "page up" and "page down" to search the history  
+"\e[5~": history-search-backward  
+"\e[6~": history-search-forward  
 
 
   另外，删除这两行前面的#，在退出保存前，可将“5~”更改为“A”，将“6~”更改为“B”，然后再退出保存，重新登录terminal。这样可以直接使用 【向上】和 【向下】箭头（按键）进行上下切换。  
