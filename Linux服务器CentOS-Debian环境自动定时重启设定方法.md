@@ -27,7 +27,7 @@ crontab -e
 
 第三、保存退出重启生效
 
-/etc/rc.d/init.d/crond stop
-/etc/rc.d/init.d/crond start
+/etc/init.d/cron stop
+/etc/init.d/cron start
 
 这样执行后就可以生效，可以实现我们需要的定时自动重启服务器的功能。其实那朋友说每天需要登录后台重启也是不正确的，我们可以直接登录SSH，然后执行reboot重启，也没有您说的需要登录网站后台点击他的重启按钮。
