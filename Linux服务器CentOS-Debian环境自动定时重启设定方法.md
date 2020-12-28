@@ -25,7 +25,7 @@ crontab -e
 
 丢进去这个脚本，表示每天凌晨1点重启服务器。编辑完毕之后:wq保存退出。
 
-第三、保存退出重启生效
+第三、保存退出重启生效  
 Debian重启  
 /etc/init.d/cron stop  
 /etc/init.d/cron start  
