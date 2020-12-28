@@ -30,7 +30,14 @@ Debian重启
 /etc/init.d/cron stop  
 /etc/init.d/cron start  
 CentOS重启  
-/etc/rc.d/init.d/crond stop  
-/etc/rc.d/init.d/crond start  
+cron 是linux的内置服务，但它不自动起来，可以用以下的方法启动、关闭这个服务：  
+/sbin/service crond start //启动服务  
+/sbin/service crond stop //关闭服务  
+/sbin/service crond restart //重启服务  
+/sbin/service crond reload //重新载入配置  
+
+查看crontab服务状态：service crond status  
+
+手动启动crontab服务：service crond start   
 
 这样执行后就可以生效，可以实现我们需要的定时自动重启服务器的功能。其实那朋友说每天需要登录后台重启也是不正确的，我们可以直接登录SSH，然后执行reboot重启，也没有您说的需要登录网站后台点击他的重启按钮。
