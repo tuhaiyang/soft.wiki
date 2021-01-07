@@ -20,6 +20,7 @@ max protocol = SMB3
   
 ;allow android phone, etc.    
 server min protocol = NT1  
+client min protocol = NT1  
   
 ;vista and later    
 ;server min protocol = SMB2  
