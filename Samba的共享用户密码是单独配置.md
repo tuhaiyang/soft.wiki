@@ -15,14 +15,14 @@ samba操作命令介绍
 * disable   Disable service autostart  
 
 配置兼容安卓老手机  
-        ;max protocol = SMB2, same to 'server max protocol'    
-        max protocol = SMB3  
-
-        ;allow android phone, etc.  
-        server min protocol = NT1  
-
-        ;vista and later  
-        ;server min protocol = SMB2  
-
-        ;only allow win8 and later  
-        ;server min protocol = SMB3  
+;max protocol = SMB2, same to 'server max protocol'      
+max protocol = SMB3  
+  
+;allow android phone, etc.    
+server min protocol = NT1  
+  
+;vista and later    
+;server min protocol = SMB2  
+  
+;only allow win8 and later    
+;server min protocol = SMB3   
