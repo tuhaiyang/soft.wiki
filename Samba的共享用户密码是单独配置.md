@@ -14,8 +14,8 @@ samba操作命令介绍
 * enable    Enable service autostart  
 * disable   Disable service autostart  
 
-配置兼容安卓老手机
-        ;max protocol = SMB2, same to 'server max protocol'  
+配置兼容安卓老手机  
+        ;max protocol = SMB2, same to 'server max protocol'    
         max protocol = SMB3  
 
         ;allow android phone, etc.  
