@@ -3,7 +3,7 @@
 Ubuntu 18.04的系统时间由timedatectl来管理，更改方法是执行这条语句然后重启：  
 
 
-1. timedatectl set-local-rtc 1 --adjust-system-clock  
+1.  timedatectl set-local-rtc 1 --adjust-system-clock  
 
-2.查询硬件时间命令 sudo hwclock  
+2. 查询硬件时间命令 sudo hwclock  
 这样问题就解决了！
