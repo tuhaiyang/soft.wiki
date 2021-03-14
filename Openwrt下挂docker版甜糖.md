@@ -44,10 +44,10 @@ U盘需要一直插在N1上，因为甜糖需要将缓存写入U盘。
 运行下面的命令  
 方法1：  docker logs ttnode #ttnode 参数是容器名。注意：只需要运行这句命令就可以查看到端口和绑定设备的二维码  
 方法2：  docker exec -it ttnode /bin/bash     #该命令是进入ttnode容器的命令。ttnode是容器名称  
-        ifconfig       #可以查看容器eth0的ip  
-        apt-get update #刷样软件库 
-        apt install lsof #该命令是安装lsof工具命令
-        lsof -Pnl +M -i4   #这是查看程序占用端口的命令
+        ifconfig       #可以查看容器eth0的ip   
+        apt-get update #刷样软件库  
+        apt install lsof #该命令是安装lsof工具命令  
+        lsof -Pnl +M -i4   #这是查看程序占用端口的命令  
 
 注意：端口转发是在宽带拨号的那个路由器上进行的操作，每个路由器的端口转发的界面都不一样  
 甜糖容器限制内存的方法（防止机器跑死）  
