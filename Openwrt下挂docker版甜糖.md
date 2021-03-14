@@ -52,7 +52,7 @@ U盘需要一直插在N1上，因为甜糖需要将缓存写入U盘。
 注意：端口转发是在宽带拨号的那个路由器上进行的操作，每个路由器的端口转发的界面都不一样  
 甜糖容器限制内存的方法（防止机器跑死）  
 
-docker update ttnode --memory-swap -1 -m 1080M   1080M是指1G内存，这个根据自己实际情况来定夺！  
+docker update ttnode --memory-swap -1 -m 1080M    #1080M是指1G内存，这个根据自己实际情况来定夺！  
 
 docker stats   执行查看  
 
