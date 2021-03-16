@@ -56,3 +56,27 @@ docker update ttnode --memory-swap -1 -m 1080M    #1080M是指1G内存，这个�
 
 docker stats   执行查看  
 
+Docker常用命令：  
+docker pull 镜像名称                                             #拉去镜像  
+
+docker ps -a                                                        #查看容器列表  
+
+docker stats                                                        #查看运行中容器对硬件资源的占用情况。  
+
+docker exec -it 容器名称 /bin/bash                         #进入容器命令  
+
+exit                                                                     #退出容器命令  
+
+docker rm -f 容器名称                                            #强制删除容器  
+
+docker images                                                      #镜像列表  
+
+docker image rm -f 镜像id                                      #强制删除镜像  
+
+docker network ls                                                 #查看网络模式  
+
+docker network rm 网络名称                                 #删除网络模式  
+
+docker restart 容器名称                                           #重启容器  
+
+docker stop 容器名称                                               #暂停容器  
