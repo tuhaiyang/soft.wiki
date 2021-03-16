@@ -11,8 +11,8 @@ Arm设备（刷好带docker的openwrt固件）
 注意这里的打开upnp是指打开你的宽带拨号的路由器的upnp。每个人的路由器不一样的就不做演示了。一般百度都能找得到。  
 
 1.U盘挂载（通用步骤）  
-root@OpenWrt:~# umount /mnt/sda1/ 先取消挂载  
-root@OpenWrt:~# mkfs.ext4 /dev/sda1 把U盘格式化ext4格式  
+ umount /mnt/sda1/ 先取消挂载  
+ mkfs.ext4 /dev/sda1 把U盘格式化ext4格式  
 将U盘插入到N1上，然后进入N1后台-系统-挂载点进行设置，请看下面图片教程将U盘挂载到/mnt/ssd1（这一步主要是想让大家的存储设备都挂载 
  到/mnt/ssd1这个路径上，小白不要乱修改路径，采用uuid挂载的好处在于不会因为热插拔或重启设备导致挂载路径发生改变）  
 
