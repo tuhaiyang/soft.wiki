@@ -43,10 +43,13 @@ U盘需要一直插在N1上，因为甜糖需要将缓存写入U盘。
 这个方法很好的解决了DMZ把所有端口都给了甜糖设备的问题，所以upnp不生效也可以通过这个方法解决单宽带多开问题。  
 疑惑解答：经过测试，如果缓存的文件没有动过手脚的话，这三个端口号是不会发生改变的。即使容器删掉再建都不会变（ip不变，mac不变下），所以不要去动缓存文件哟，会导致端口发生变化哟。  
 运行下面的命令  
-方法1：  docker logs ttnode #ttnode 参数是容器名。注意：只需要运行这句命令就可以查看到端口和绑定设备的二维码  
-方法2：  docker exec -it ttnode /bin/bash     #该命令是进入ttnode容器的命令。ttnode是容器名称  
+方法1：   
+docker logs ttnode #ttnode 参数是容器名。注意：只需要运行这句命令就可以查看到端口和绑定设备的二维码  
+
+方法2：  
+docker exec -it ttnode /bin/bash     #该命令是进入ttnode容器的命令。ttnode是容器名称  
         ifconfig       #可以查看容器eth0的ip   
-        apt-get update #刷样软件库  
+        apt-get update #刷新软件库  
         apt install lsof #该命令是安装lsof工具命令  
         lsof -Pnl +M -i4   #这是查看程序占用端口的命令  
 
