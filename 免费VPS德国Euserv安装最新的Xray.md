@@ -42,7 +42,7 @@ Cloudflare的CDN，目前只能使用websocket协议，XTLS不支持websocket协
 
 需要强调的是Euserv不支持BBR加速，所以在选择BBR的时候要不安装  
 ![](https://i.loli.net/2020/12/23/ELSF2ygijuIBP3X.png)  
-## 五、客户端使用  
+## 五、Qv2ray客户端使用  
 ![](https://i.loli.net/2020/12/23/blZN8m2DWQzLRXq.png)  
 ![](https://i.loli.net/2020/12/23/n7ysadxt91GXZI8.png)  
 完成.
