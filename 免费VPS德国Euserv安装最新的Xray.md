@@ -22,11 +22,11 @@ Euserv最难的就是获取证书，大部分脚本也是在这里错误，我�
 把生成的域名证书文件复制到root根目录下，cp /root/.acme.sh/您的域名_ecc/您的域名.cer /root/xray.pem   
 cp /root/.acme.sh/您的域名_ecc/您的域名.key /root/xray.key  
 如果还有错误尝试一下下面的命令: 
-`yum install socat #通过80端口生成证书的依赖 #centos7系统  
- yum install netcat #centos7系统  
+`yum install socat #通过80端口生成证书的依赖 #centos7系统`     
+ `yum install netcat #centos7系统`    
  ​
- apt-get install openssl cron socat curl   #debian系统  
- apt-get -y install netcat   #debian系统  
+ `apt-get install openssl cron socat curl   #debian系统 `   
+ ` apt-get -y install netcat   #debian系统 `   
  ​
  安装成功后执行 source ~/.bashrc 以确保脚本所设置的命令别名生效` 
 ## 四、一键安装代码  
