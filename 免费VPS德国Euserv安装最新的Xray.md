@@ -21,7 +21,7 @@ Euserv最难的就是获取证书，大部分脚本也是在这里错误，我�
 `bash /root/.acme.sh/acme.sh --issue -d 域名 --debug --standalone --keylength ec-256 --listen-v6`  
 把生成的域名证书文件复制到root根目录下，cp /root/.acme.sh/您的域名_ecc/您的域名.cer /root/xray.pem   
 cp /root/.acme.sh/您的域名_ecc/您的域名.key /root/xray.key  
-如果还有错误尝试一下下面的命令: 
+如果还有错误尝试一下下面的命令:   
 `yum install socat #通过80端口生成证书的依赖 #centos7系统`     
  `yum install netcat #centos7系统`    
  ​
