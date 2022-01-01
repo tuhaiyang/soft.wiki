@@ -24,6 +24,7 @@ Euserv最难的就是获取证书，大部分脚本也是在这里错误，我�
 再运行一次这个命令，重新安装自动安装xray命令就可以了  
 ### 安装 acme.sh   
 `curl  https://get.acme.sh | sh -s email=my@example.com`  
+### 运行生成证书命令  
 `bash /root/.acme.sh/acme.sh --issue -d 域名 --debug --standalone --keylength ec-256 --listen-v6`  
 把生成的域名证书文件复制到root根目录下，cp /root/.acme.sh/您的域名_ecc/您的域名.cer /root/xray.pem   
 cp /root/.acme.sh/您的域名_ecc/您的域名.key /root/xray.key  
