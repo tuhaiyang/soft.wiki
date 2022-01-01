@@ -22,6 +22,8 @@ Xray目前已经独立运作，截止到这个文章最新版本是1.1.4版本�
 ## 三、证书安装  
 Euserv最难的就是获取证书，大部分脚本也是在这里错误，我们先运行下面的命令，自动安装时候证书错误  
 再运行一次这个命令，重新安装自动安装xray命令就可以了  
+### ## 安装 acme.sh   
+`curl  https://get.acme.sh | sh -s email=my@example.com`  
 `bash /root/.acme.sh/acme.sh --issue -d 域名 --debug --standalone --keylength ec-256 --listen-v6`  
 把生成的域名证书文件复制到root根目录下，cp /root/.acme.sh/您的域名_ecc/您的域名.cer /root/xray.pem   
 cp /root/.acme.sh/您的域名_ecc/您的域名.key /root/xray.key  
