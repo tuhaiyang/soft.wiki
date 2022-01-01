@@ -19,7 +19,7 @@ Xray目前已经独立运作，截止到这个文章最新版本是1.1.4版本�
 `deb http://mirrors.ustc.edu.cn/debian buster-updates main contrib non-free`  
 `deb http://mirrors.ustc.edu.cn/debian buster-backports main contrib non-free`  
 `deb http://mirrors.ustc.edu.cn/debian-security/ buster/updates main contrib non-free`  
-## 三、证书安装  
+##三、证书安装  
 Euserv最难的就是获取证书，大部分脚本也是在这里错误，我们先运行下面的命令，自动安装时候证书错误  
 再运行一次这个命令，重新安装自动安装xray命令就可以了  
 ### ## 安装 acme.sh   
