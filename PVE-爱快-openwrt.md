@@ -21,9 +21,9 @@ shell里面输入命令：
 修改文件/etc/modules,加入如下的行  
 `nano /etc/modules`  
 在里面填入  
-`vfio
-vfio_iommu_type1
-vfio_pci
+`vfio  
+vfio_iommu_type1  
+vfio_pci  
 vfio_virqfd`  
 执行命令来更新initramfs  
 `update-initramfs -u -k all`  
