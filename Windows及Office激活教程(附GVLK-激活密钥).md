@@ -137,7 +137,9 @@ YDRBP-3D83W-TY26F-D46B2-XCKRJ
 Windows 7 Enterprise E  
 C29WB-22CC8-VJ326-GHFJW-H9DH4  `
 ### Office KMS 激活密钥（GVLK Key）  
-`Office Professional Plus 2019  
+`Office LTSC Professional Plus 2021  
+FXYTK-NJJ8C-GB6DW-3DYQT-6F7TH  
+Office Professional Plus 2019  
 NMMKJ-6RK4F-KMJVX-8D9MJ-6MWKP  
 
 Office Professional Plus 2016  
