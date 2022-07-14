@@ -29,16 +29,16 @@ slmgr /ato
 
 这时候出现的窗口中，提示永久激活 或者 激活剩余时间，说明已经激活成功，大家可以自己试试操作。  
 
-# 是用于卸载当前电脑的密钥  
+#是用于卸载当前电脑的密钥  
 slmgr.vbs /upk  
 
-# 其中XXXX是密钥，一般用上面的密钥即可，更换成自己系统对应版本密钥  
+#其中XXXX是密钥，一般用上面的密钥即可，更换成自己系统对应版本密钥  
 slmgr /ipk W269N-WFGWX-YVC9B-4J6C9-T83GX  
 
-# 设置kms服务器地址，kms地址失效，可以尝试其他地址。  
+#设置kms服务器地址，kms地址失效，可以尝试其他地址。  
 slmgr /skms kms.xspace.in  
 
-# 是激活命令，连接到kms服务器进行windows激活  
+#是激活命令，连接到kms服务器进行windows激活  
 slmgr /ato  
 1.Kms激活Office  
 各个版本Office安装路径不同，默认为磁盘C,根据自己情况输入,最简单的就是哪个文件夹有ospp.vbs，就在哪里操作。  
@@ -46,38 +46,38 @@ slmgr /ato
 
 下面以64位软件举例，管理员身份运行CMD。  
 
-# Office 2010  
+#Office 2010  
 cd "C:\Program Files\Microsoft Office\Office14\"  
 
-# Office 2013  
+#Office 2013  
 cd "C:\Program Files\Microsoft Office\Office15\"  
 
-# Office 2016 / 2019  
+#Office 2016 / 2019  
 cd "C:\Program Files\Microsoft Office\Office16\"  
 完整步骤如下：  
 
-# 查看证书          
+#查看证书          
 cscript ospp.vbs /dstatus  
 
 #联网激活          
 cscript ospp.vbs /act  
 
-# 安装密钥  用对应版本的激活码替换XXXXX ，不要无脑复制粘贴哦        
+#安装密钥  用对应版本的激活码替换XXXXX ，不要无脑复制粘贴哦        
 cscript ospp.vbs /inpkey:NMMKJ-6RK4F-KMJVX-8D9MJ-6MWKP  
 
-# 卸载密钥          
+#卸载密钥          
 cscript ospp.vbs /unpkey:NMMKJ-6RK4F-KMJVX-8D9MJ-6MWKP  
 
-# 显示安装ID      
+#显示安装ID      
 cscript ospp.vbs /dinstid  
 
-# 输入确认ID    [id]为你自己的确认Id  
+#输入确认ID    [id]为你自己的确认Id  
 cscript ospp.vbs /actcid:[id]  
 
-# 设定KMS服务器   
+#设定KMS服务器   
 cscript ospp.vbs /sethst:kms.jihuo.ma  
 
-# 联网激活  
+#联网激活  
 cscript ospp.vbs /act  
 看到 Product activation successful 就是激活成功了。  
 
