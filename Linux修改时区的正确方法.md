@@ -1,4 +1,4 @@
-timedatectl set-timezone Asia/Shanghai
+## timedatectl set-timezone Asia/Shanghai
 
 ## rm /etc/localtime   
 
