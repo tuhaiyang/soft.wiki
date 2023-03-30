@@ -4,4 +4,10 @@
 
 ### sudo apt-get dist-upgrade: 进行系统版本的升级(Ubuntu版本的升级)
 
-### sudo do-release-upgrade: Ubuntu官方推荐的系统升级方式,若加参数-d还可以升级到开发版本,但会不稳定
+### sudo do-release-upgrade: Ubuntu官方推荐的系统升级方式,若加参数-d还可以升级到开发版本,但会不稳定  
+
+
+### sudo apt update  
+### sudo apt upgrade 
+### sudo apt dist-upgrade 
+### sudo do-release-upgrade  
