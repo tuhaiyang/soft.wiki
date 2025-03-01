@@ -19,5 +19,6 @@ vmkfstools -x repair /vmfs/volumes/5d582a2a-40abb997-8ffd-e43a6e0448e3/LEDE/open
 2. 另一个方法是，如果你已经用了vmdk格式的文件，并且不想重新安装，可以用下面的命令转换现有硬盘：  
 vmkfstools -i source_file destination_file -d thin（source_file 就是出错信息里面提示的那个vmdk文件的路径，  
 destination_file 名字自己定义一个就行）  
-转换完毕之后就会生成两个vmdk文件，比如20201205_LEDE_1907.vmdk和20201205_LEDE_1907-flat.vmdk。  
+转换完毕之后就会生成两个vmdk文件，比如20201205_LEDE_1907.vmdk和20201205_LEDE_1907-flat.vmdk。 
+ 
 然后从虚拟机中删除之前的硬盘，添加现有硬盘，选中刚刚转换出来的新硬盘即可。  
