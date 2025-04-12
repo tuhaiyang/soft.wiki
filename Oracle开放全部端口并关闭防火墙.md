@@ -1,12 +1,15 @@
 登陆甲骨文后台打开实例  
 找到子网点击进去  
-![](https://t.663618.xyz/i/2022/11/21/1649512180362637b916b09ae5.png)
-点击进去安全组  
-![](https://t.663618.xyz/i/2022/11/21/1649512205495637b916ca5950.png)
+![](https://t.663618.xyz/i/2022/11/21/1649512180362637b916b09ae5.png)  
+
+点击进去安全组    
+
+![](https://t.663618.xyz/i/2022/11/21/1649512205495637b916ca5950.png)  
 
 修改安全组，为图描述选项随意！  
 
-![](https://t.663618.xyz/i/2022/11/21/1649512222363637b916e5d84a.png)
+![](https://t.663618.xyz/i/2022/11/21/1649512222363637b916e5d84a.png)  
+
 
 # 一、Ubuntu系统
 ## 1、开放所有端口
@@ -14,7 +17,8 @@
 `iptables -P FORWARD ACCEPT`  
 `iptables -P OUTPUT ACCEPT`  
 `iptables -F`  
-## 2、关闭或强制删除防火墙
+## 2、关闭或强制删除防火墙  
+` apt remove iptables`  
 `apt-get purge netfilter-persistent && reboot`  
 或 `rm -rf /etc/iptables && reboot`  
 
