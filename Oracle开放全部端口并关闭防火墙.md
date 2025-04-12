@@ -10,20 +10,20 @@
 
 # 一、Ubuntu系统
 ## 1、开放所有端口
-`iptables -P INPUT ACCEPT`
-`iptables -P FORWARD ACCEPT`
-`iptables -P OUTPUT ACCEPT`
-`iptables -F`
+`iptables -P INPUT ACCEPT`  
+`iptables -P FORWARD ACCEPT`  
+`iptables -P OUTPUT ACCEPT`  
+`iptables -F`  
 ## 2、关闭或强制删除防火墙
-`apt-get purge netfilter-persistent && reboot`
-或 `rm -rf /etc/iptables && reboot`
+`apt-get purge netfilter-persistent && reboot`  
+或 `rm -rf /etc/iptables && reboot`  
 
 # 二、Centos系统
 ## 1、删除多余附件
-`systemctl stop oracle-cloud-agent`
-`systemctl disable oracle-cloud-agent`
-`systemctl stop oracle-cloud-agent-updater`
-`systemctl disable oracle-cloud-agent-updater`
+`systemctl stop oracle-cloud-agent`  
+`systemctl disable oracle-cloud-agent`  
+`systemctl stop oracle-cloud-agent-updater`  
+`systemctl disable oracle-cloud-agent-updater`  
 ## 2、停止firewall并禁止自启动
-`systemctl stop firewalld.service`
-`systemctl disable firewalld.service`
+`systemctl stop firewalld.service`  
+`systemctl disable firewalld.service`  
