@@ -32,7 +32,7 @@
 
 `export PS1='${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ '  `  
 
-`eval `dircolors $HOME/.dir_colors`  `  
+ eval `dircolors $HOME/.dir_colors`  
 
 #Some more alias to avoid making mistakes:    
 #alias rm='rm -i'  
