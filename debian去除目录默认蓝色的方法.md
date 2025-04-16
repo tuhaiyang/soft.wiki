@@ -9,7 +9,7 @@
 `echo "OTHER_WRITABLE 01;35" >> $HOME/.dir_colors`  
 2、然后在.bashrc里添加（这个.bashrc可以通过“find / -name .bashrc”命令查找，我的是修改的/home/.bashrc）：    
 
-`eval `dircolors $HOME/.dir_colors``  
+eval `dircolors $HOME/.dir_colors`  
 3、最后执行以下命令，使修改生效：  
 
 `source ~/.bashrc`  
